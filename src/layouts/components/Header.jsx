@@ -39,32 +39,32 @@ function Header({ onSearch }) {
     <div className="header">
       {/* Make logo clickable and link to home page */}
       <Link to="/" className="logo-link">
-        <div className="logo">Mankind Matrix</div>
+        <div className="logo">Arisen Application</div>
       </Link>
-      
+
       {/* Mobile menu toggle button */}
       <div
-        className={`mobile-menu-toggle ${isMobile ? 'mobile-transparent' : ''}`}
+        className={`mobile-menu-toggle ${isMobile ? "mobile-transparent" : ""}`}
         onClick={toggleMobileMenu}
       >
         {mobileMenuOpen ? <FaTimes /> : <FaBars />}
       </div>
-      
-      <div className={`header-right ${mobileMenuOpen ? 'mobile-open' : ''}`}>
-      <nav className="nav-links">
-          <Link to='/products'>Products</Link>
-          <Link to='/blog'>Blog</Link>
-          <Link to='/about'>About</Link>
-          <Link to='/contact'>Contact</Link>
+
+      <div className={`header-right ${mobileMenuOpen ? "mobile-open" : ""}`}>
+        <nav className="nav-links">
+          <Link to="/products">Products</Link>
+          <Link to="/blog">Blog</Link>
+          <Link to="/about">About</Link>
+          <Link to="/contact">Contact</Link>
         </nav>
       </div>
-     
+
       {/* Actions section with conditional rendering based on authentication */}
-      <div className={`header-actions ${isMobile ? 'mobile-transparent' : ''}`}>
+      <div className={`header-actions ${isMobile ? "mobile-transparent" : ""}`}>
         {isAuthenticated ? (
           <>
             {/* Admin icon - only show when user role is admin */}
-            {user?.role === 'ADMIN' && (
+            {user?.role === "ADMIN" && (
               <Link to="/admin" className="admin-icon-wrapper">
                 <FaUserShield className="admin-icon" />
               </Link>
@@ -72,20 +72,20 @@ function Header({ onSearch }) {
 
             {/* Notifications Component - only show when logged in */}
             <NotificationsUI />
-           
+
             {/* Cart icon with item count - only show when logged in */}
             <Link
               to="/cart"
-              className={`cart-icon-wrapper ${isMobile ? 'mobile-transparent' : ''}`}
+              className={`cart-icon-wrapper ${
+                isMobile ? "mobile-transparent" : ""
+              }`}
             >
               <FaShoppingCart className="cart-icon" />
-              {itemCount > 0 && (
-                <span className="cart-count">{itemCount}</span>
-              )}
+              {itemCount > 0 && <span className="cart-count">{itemCount}</span>}
             </Link>
 
             {/* Logout button - only show when logged in */}
-            <LogoutButton 
+            <LogoutButton
               className="header-logout-btn"
               children={<FaSignOutAlt />}
               showConfirmation={true}

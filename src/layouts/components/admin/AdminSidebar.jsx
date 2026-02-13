@@ -164,13 +164,10 @@ const AdminSidebar = ({ open, onToggle }) => {
   const drawerContent = (
     <Box className="admin-drawer-content">
       {/* Header */}
-        <Box className="admin-drawer-header">
-          <Typography
-            variant="h6"
-            className="admin-drawer-title"
-          >
-            Admin Panel
-          </Typography>
+      <Box className="admin-drawer-header">
+        <Typography variant="h6" className="admin-drawer-title">
+          Admin Panel
+        </Typography>
       </Box>
 
       {/* Navigation */}
@@ -180,11 +177,8 @@ const AdminSidebar = ({ open, onToggle }) => {
 
       {/* Footer */}
       <Box className="admin-drawer-footer">
-        <Typography
-          variant="caption"
-          className="admin-drawer-footer-text"
-        >
-          Mankind Admin v1.0
+        <Typography variant="caption" className="admin-drawer-footer-text">
+          Arisen Admin v1.0
         </Typography>
       </Box>
     </Box>

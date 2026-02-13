@@ -49,31 +49,31 @@ const InvoiceGenerator = ({ orderData }) => {
 
   // This would typically come from your order data
   const invoiceData = {
-    invoiceNumber: 'INV-2024-001',
+    invoiceNumber: "INV-2024-001",
     date: new Date().toLocaleDateString(),
     company: {
-      name: 'Mankind Matrix',
-      address: '123 Business Street',
-      city: 'New York',
-      country: 'USA',
-      email: 'contact@mankindmatrix.com',
-      phone: '+1 (555) 123-4567'
+      name: "Arisen Application",
+      address: "380 E US Highway",
+      city: "Little Elm",
+      country: "USA",
+      email: "contact@arisenit.com",
+      phone: "+1 (901) 431-1127",
     },
     customer: {
-      name: orderData?.customerName || 'John Doe',
-      address: orderData?.customerAddress || '456 Customer Ave',
-      city: orderData?.customerCity || 'New York',
-      country: orderData?.customerCountry || 'USA',
-      email: orderData?.customerEmail || 'customer@example.com'
+      name: orderData?.customerName || "John Doe",
+      address: orderData?.customerAddress || "456 Customer Ave",
+      city: orderData?.customerCity || "New York",
+      country: orderData?.customerCountry || "USA",
+      email: orderData?.customerEmail || "customer@example.com",
     },
     items: orderData?.items || [
-      { id: 1, name: 'Product 1', quantity: 2, price: 99.99 },
-      { id: 2, name: 'Product 2', quantity: 1, price: 149.99 }
+      { id: 1, name: "Product 1", quantity: 2, price: 99.99 },
+      { id: 2, name: "Product 2", quantity: 1, price: 149.99 },
     ],
-    paymentMethod: orderData?.paymentMethod || 'Credit Card',
+    paymentMethod: orderData?.paymentMethod || "Credit Card",
     subtotal: 349.97,
     tax: 34.99,
-    total: 384.96
+    total: 384.96,
   };
 
   const handleDownloadPDF = async () => {

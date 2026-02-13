@@ -1,6 +1,6 @@
-# Mankind Matrix
+# Arisen Application
 
-**Mankind Matrix** is a React-based frontend application designed to showcase AI and Semiconductor products in an interactive and scalable interface.
+**Arisen Application** is a React-based frontend application designed to showcase AI and Semiconductor products in an interactive and scalable interface.
 ---
 
 ## ⚙️ Tech Stack
@@ -46,7 +46,7 @@ npm start
 
 ### 3. Clone This Repository
 
-To work with the **Mankind Matrix** project, clone the `master` branch:
+To work with the **Arisen Application** project, clone the `master` branch:
 
 ```bash
 git clone --branch master https://github.com/Nikhilbansal777/mankind_matrix
@@ -169,7 +169,7 @@ We welcome contributions! Please follow the steps below to contribute effectivel
 ## 📂 Project Structure (Sample)
 
 ```
-mankind_matrix/
+arisen-application/
 ├── public/
 ├── src/
 │   ├-- layouts/

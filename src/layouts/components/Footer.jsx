@@ -9,7 +9,7 @@ function Footer() {
         <div className="footer-column">
           <h4>About</h4>
           <ul>
-            <li>About Mankind Matrix</li>
+            <li>About Arisen Application</li>
             <li>Our Vision</li>
             <li>Terms of Service</li>
             <li>Privacy Policy</li>

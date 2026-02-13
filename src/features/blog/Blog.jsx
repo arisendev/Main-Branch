@@ -6,29 +6,34 @@ import withLayout from "../../layouts/HOC/withLayout";
 const blogPosts = [
   {
     id: 1,
-    title: 'Exciting New Product Launches!',
-    date: '2024-06-20',
-    author: 'Team Mankind Matrix',
-    summary: 'We are thrilled to announce the launch of our latest products. Check out what’s new in our store and discover exclusive features and offers!',
-    description: 'Here is the full description for the new product launches.\nYou can add as much detail as you want here.\nThis will be shown in the modal when you click the saved post.\n\n- Feature 1: Amazing speed\n- Feature 2: Great value\n- Feature 3: 24/7 support',
-    category: 'Product Update',
+    title: "Exciting New Product Launches!",
+    date: "2024-06-20",
+    author: "Team Arisen Application",
+    summary:
+      "We are thrilled to announce the launch of our latest products. Check out what’s new in our store and discover exclusive features and offers!",
+    description:
+      "Here is the full description for the new product launches.\nYou can add as much detail as you want here.\nThis will be shown in the modal when you click the saved post.\n\n- Feature 1: Amazing speed\n- Feature 2: Great value\n- Feature 3: 24/7 support",
+    category: "Product Update",
   },
   {
     id: 2,
-    title: 'June Newsletter: What’s New?',
-    date: '2024-06-15',
-    author: 'Marketing Team',
-    summary: 'Our June newsletter is out! Get the latest updates, tips, and special deals delivered straight to your inbox. Don’t miss out on our summer promotions.',
-    fullContent: 'Welcome to our June newsletter!\n\nThis month, we’re excited to bring you exclusive deals, product tips, and a behind-the-scenes look at what’s coming next.\n\n- Summer Sale: Up to 30% off select items!\n- New arrivals in our product line.\n- Customer spotlight: Share your story with us!\n\nThank you for being part of our community. Stay tuned for more updates!',
-    category: 'Newsletter',
+    title: "June Newsletter: What’s New?",
+    date: "2024-06-15",
+    author: "Marketing Team",
+    summary:
+      "Our June newsletter is out! Get the latest updates, tips, and special deals delivered straight to your inbox. Don’t miss out on our summer promotions.",
+    fullContent:
+      "Welcome to our June newsletter!\n\nThis month, we’re excited to bring you exclusive deals, product tips, and a behind-the-scenes look at what’s coming next.\n\n- Summer Sale: Up to 30% off select items!\n- New arrivals in our product line.\n- Customer spotlight: Share your story with us!\n\nThank you for being part of our community. Stay tuned for more updates!",
+    category: "Newsletter",
   },
   {
     id: 3,
-    title: 'Behind the Scenes: How We Build Products',
-    date: '2024-06-10',
-    author: 'Product Team',
-    summary: 'Take a look behind the curtain at our product development process, from idea to launch. Meet the team and see how your feedback shapes our roadmap.',
-    category: 'Company News',
+    title: "Behind the Scenes: How We Build Products",
+    date: "2024-06-10",
+    author: "Product Team",
+    summary:
+      "Take a look behind the curtain at our product development process, from idea to launch. Meet the team and see how your feedback shapes our roadmap.",
+    category: "Company News",
   },
 ];
 

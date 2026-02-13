@@ -6,7 +6,7 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
   position: sticky;
   top: 0;
   z-index: 40;
@@ -276,7 +276,7 @@
 
 .notification-panel.active {
   background-color: white;
-  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
   border-radius: 8px;
 }
 
@@ -302,9 +302,15 @@
 
 /* Animations */
 @keyframes cartPulse {
-  0% { transform: scale(1); }
-  50% { transform: scale(1.2); }
-  100% { transform: scale(1); }
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.2);
+  }
+  100% {
+    transform: scale(1);
+  }
 }
 
 .cart-pulse {
@@ -316,9 +322,15 @@
 }
 
 @keyframes notification-pulse {
-  0% { transform: scale(1); }
-  50% { transform: scale(1.1); }
-  100% { transform: scale(1); }
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1);
+  }
 }
 
 .notification-pulse {
@@ -339,7 +351,7 @@
   .header {
     padding: 1rem 1.5rem;
   }
-  
+
   .nav-links {
     gap: 1.5rem;
   }
@@ -350,20 +362,20 @@
     padding: 1rem;
     height: 80px;
   }
-  
+
   .logo {
     font-size: 1.5rem;
   }
-  
+
   .mobile-menu-toggle {
     display: block;
     z-index: 100;
   }
-  
+
   .mobile-menu-toggle:hover {
     opacity: 0.8;
   }
-  
+
   .header-right {
     position: fixed;
     top: 0;
@@ -378,23 +390,23 @@
     transition: left 0.3s ease;
     z-index: 90;
   }
-  
+
   .header-right.mobile-open {
     left: 0;
   }
-  
+
   .nav-links {
     flex-direction: column;
     gap: 2rem;
   }
-  
+
   .nav-links a {
     font-size: 1.2rem;
     padding: 1rem;
     border-radius: 8px;
     transition: background-color 0.2s ease;
   }
-  
+
   .header-actions {
     position: fixed;
     top: 20px;
@@ -402,50 +414,50 @@
     gap: 12px;
     z-index: 100;
   }
-  
+
   .cart-icon-wrapper {
     font-size: 1.2rem;
   }
-  
+
   .cart-icon-wrapper:hover {
     opacity: 0.8;
   }
-  
+
   .notification-panel {
     top: 60px;
     right: 10px;
   }
-  
+
   /* Mobile styles for login/logout buttons */
   .header-login-btn {
     padding: 6px 12px;
     font-size: 0.9rem;
   }
-  
+
   .header-logout-btn {
     width: 32px;
     height: 32px;
     padding: 0;
     font-size: 0.9rem;
   }
-  
+
   .admin-icon-wrapper {
     width: 32px;
     height: 32px;
     padding: 0;
     font-size: 0.9rem;
   }
-  
+
   .header-login-btn svg,
   .header-logout-btn svg,
   .admin-icon {
     font-size: 1rem;
   }
-  
+
   .login-text {
     display: none; /* Hide text on mobile, show only icon */
   }
-  
+
   .header-logout-btn svg,
   .logout-spinner,
   .admin-icon {

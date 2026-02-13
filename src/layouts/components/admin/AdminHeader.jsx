@@ -50,10 +50,7 @@ const AdminHeader = ({ onToggleSidebar, sidebarOpen }) => {
   const open = Boolean(anchorEl);
 
   return (
-    <AppBar
-      position="fixed"
-      className="admin-header-appbar"
-    >
+    <AppBar position="fixed" className="admin-header-appbar">
       <Toolbar>
         {/* Menu toggle button */}
         <IconButton
@@ -67,12 +64,8 @@ const AdminHeader = ({ onToggleSidebar, sidebarOpen }) => {
         </IconButton>
 
         <Link to="/" className="admin-logo-link">
-          <Typography
-            variant="h6"
-            component="div"
-            className="admin-title"
-          >
-            Mankind Matrix
+          <Typography variant="h6" component="div" className="admin-title">
+            Arisen Application
           </Typography>
         </Link>
 
@@ -83,14 +76,14 @@ const AdminHeader = ({ onToggleSidebar, sidebarOpen }) => {
             size="large"
             edge="end"
             aria-label="account of current user"
-            aria-controls={open ? 'account-menu' : undefined}
+            aria-controls={open ? "account-menu" : undefined}
             aria-haspopup="true"
             onClick={handleProfileMenuOpen}
             color="inherit"
             className="admin-user-profile-btn"
           >
             <Avatar className="admin-user-avatar">
-              {user?.firstName?.[0] || user?.email?.[0] || 'A'}
+              {user?.firstName?.[0] || user?.email?.[0] || "A"}
             </Avatar>
           </IconButton>
 
@@ -98,12 +91,11 @@ const AdminHeader = ({ onToggleSidebar, sidebarOpen }) => {
           <NotificationsUI />
 
           {/* Logout Button */}
-          <LogoutButton 
+          <LogoutButton
             className="header-logout-btn"
             children={<FaSignOutAlt />}
             showConfirmation={true}
           />
-
 
           {/* Profile dropdown menu */}
           <Menu
@@ -114,16 +106,20 @@ const AdminHeader = ({ onToggleSidebar, sidebarOpen }) => {
             onClick={handleProfileMenuClose}
             PaperProps={{
               elevation: 0,
-              className: "admin-profile-menu"
+              className: "admin-profile-menu",
             }}
-            transformOrigin={{ horizontal: 'right', vertical: 'top' }}
-            anchorOrigin={{ horizontal: 'right', vertical: 'bottom' }}
+            transformOrigin={{ horizontal: "right", vertical: "top" }}
+            anchorOrigin={{ horizontal: "right", vertical: "bottom" }}
           >
             <MenuItem onClick={handleProfileMenuClose}>
               <Avatar className="admin-menu-item-avatar" />
               <ListItemText
-                primary={user?.firstName ? `${user.firstName} ${user.lastName}` : 'Admin User'}
-                secondary={user?.email || 'admin@example.com'}
+                primary={
+                  user?.firstName
+                    ? `${user.firstName} ${user.lastName}`
+                    : "Admin User"
+                }
+                secondary={user?.email || "admin@example.com"}
               />
             </MenuItem>
             <Divider />

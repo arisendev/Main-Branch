@@ -10,34 +10,34 @@ function NotificationsUI() {
     productNotifications: true
   });
   const [notifications, setNotifications] = useState([
-    { 
-      id: 1, 
-      message: "Welcome to Mankind Matrix!", 
-      read: false, 
-      time: "Just now", 
-      type: "welcome" 
+    {
+      id: 1,
+      message: "Welcome to Arisen Application!",
+      read: false,
+      time: "Just now",
+      type: "welcome",
     },
-    { 
-      id: 2, 
-      message: "New products added to our collection", 
-      read: false, 
+    {
+      id: 2,
+      message: "New products added to our collection",
+      read: false,
       time: "2 hours ago",
-      type: "product" 
+      type: "product",
     },
-    { 
-      id: 3, 
-      message: "Your order #12345 has been shipped", 
-      read: true, 
+    {
+      id: 3,
+      message: "Your order #12345 has been shipped",
+      read: true,
       time: "Yesterday",
-      type: "order" 
+      type: "order",
     },
-    { 
-      id: 4, 
-      message: "Special discount: 20% off all items this weekend", 
-      read: false, 
+    {
+      id: 4,
+      message: "Special discount: 20% off all items this weekend",
+      read: false,
       time: "2 days ago",
-      type: "promo" 
-    }
+      type: "promo",
+    },
   ]);
   
   const notificationPanelRef = useRef(null);
